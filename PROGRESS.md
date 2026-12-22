@@ -34,3 +34,4 @@
 | `18-concurrent-rendering/` | Concurrent Rendering | Not Started | |
 | `19-suspense/` | Suspense | Not Started | |
 | `20-react-and-browser-rendering/` | React와 브라우저 렌더링의 관계 | Not Started | |
+| `21-react-router/` | React Router와 클라이언트 사이드 라우팅 | Learning | createBrowserRouter, 공통 errorElement, lazy+Suspense 학습 중 |

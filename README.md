@@ -47,5 +47,6 @@ React의 렌더링 모델, Fiber 아키텍처, Hooks 내부 동작, 상태 관�
 | `18-concurrent-rendering/` | Concurrent Rendering |
 | `19-suspense/` | Suspense |
 | `20-react-and-browser-rendering/` | React와 브라우저 렌더링의 관계 |
+| `21-react-router/` | React Router와 클라이언트 사이드 라우팅 (React Router) |
 
 목차는 학습 진행 과정에서 확장하거나 재구성할 수 있습니다.
