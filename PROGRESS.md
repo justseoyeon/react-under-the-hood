@@ -16,7 +16,7 @@
 | --- | --- | --- | --- |
 | `01-declarative-ui-model/` | React의 선언적 UI 모델 | Completed | 명령형 vs 선언적 UI(UI = f(state)) 비교 실습 및 문서화 완료 |
 | `02-components-and-rendering/` | 컴포넌트와 렌더링 | Completed | React.createElement 객체 구조 및 부모-자식 리렌더링 실습·문서화 완료 |
-| `03-virtual-dom/` | Virtual DOM | Not Started | |
+| `03-virtual-dom/` | Virtual DOM | Completed | Virtual DOM 개념, 실제 DOM 노드 재사용 확인(useRef) 실습 및 문서화 완료 |
 | `04-reconciliation/` | Reconciliation | Not Started | |
 | `05-fiber-architecture/` | Fiber Architecture | Not Started | |
 | `06-render-and-commit-phase/` | Render Phase와 Commit Phase | Not Started | |
