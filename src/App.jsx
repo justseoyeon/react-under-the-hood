@@ -1,10 +1,10 @@
-import DomReuseDemo from "../03-virtual-dom/01-dom-reuse.jsx";
+import KeyIndexBugDemo from "../04-reconciliation/01-key-index-bug.jsx";
 
 export default function App() {
   return (
     <main style={{ fontFamily: "sans-serif", padding: "24px" }}>
       <h1>React Under the Hood</h1>
-      <DomReuseDemo />
+      <KeyIndexBugDemo />
     </main>
   );
 }
